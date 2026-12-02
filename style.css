@@ -1,1 +1,12 @@
+body{
+  max-width:800px;
+  margin:0 auto;
+  padding: 20px;
+}
 
+button{
+  font-size: 18px;
+  padding: 12px 24px;
+  max-width: 100%;
+}
+  
