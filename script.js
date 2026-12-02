@@ -7,5 +7,5 @@ let count=0;
 //ボタンがクリックされた時の処理
 btn.addEventListener("click", function(){
     count=count+1;
-    message.textContent=count+"回数クリックされました。";
+    message.textContent=count+"回クリックされました！";
 });
